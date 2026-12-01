@@ -1,6 +1,6 @@
-# Auto-École de la Préfecture — site vitrine
+# First Drive Éco Conduite — site vitrine
 
-Site one-page de l'Auto-École de la Préfecture (Nanterre, 92). Astro (statique), aucune dépendance JS côté client hormis un petit moteur d'animations maison (`src/scripts/motion.ts`).
+Site one-page de First Drive Éco Conduite (Villeneuve-le-Roi, 94). Astro (statique), aucune dépendance JS côté client hormis un petit moteur d'animations maison (`src/scripts/motion.ts`).
 
 ## Développement
 

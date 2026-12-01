@@ -1,6 +1,6 @@
 /**
  * ─────────────────────────────────────────────────────────────
- *  AUTO-ÉCOLE DE LA PRÉFECTURE (Nanterre) — Contenu du site
+ *  FIRST DRIVE ÉCO CONDUITE (Villeneuve-le-Roi) — Contenu du site
  *  Toutes les informations de l'agence sont ici.
  *  ⚠️ Les valeurs marquées TODO sont des EXEMPLES à remplacer
  *     par les vraies données avant la mise en ligne.
@@ -8,45 +8,44 @@
  */
 
 export const site = {
-  name: 'Auto-École de la Préfecture',
-  tagline: 'Auto-école à Nanterre',
-  url: 'https://www.autoecole-prefecture-nanterre.fr', // TODO : nom de domaine définitif
+  name: 'First Drive Éco Conduite',
+  tagline: 'Auto-école à Villeneuve-le-Roi',
+  url: 'https://www.firstdrive-ecoconduite.fr', // TODO : nom de domaine définitif
   description:
-    "Auto-École de la Préfecture, 68 rue des 3 Fontanot à Nanterre (92), à deux pas du RER Nanterre-Préfecture : permis B en boîte manuelle ou automatique, conduite accompagnée, code de la route. Notée 4,8/5 sur Google par 177 élèves.",
+    "First Drive Éco Conduite, 80 rue du Général de Gaulle à Villeneuve-le-Roi (94) : permis B en boîte manuelle ou automatique, conduite accompagnée et supervisée, code de la route. Notée 4,5/5 sur Google par 167 élèves.",
 
-  // Coordonnées — source : fiche Google Maps « Auto Ecole De La Prefecture » (relevée le 18/11/2026)
-  phone: '01 47 25 23 59',
-  phoneHref: '+33147252359',
+  // Coordonnées — source : fiche Google Maps « FIRST DRIVE éco Conduite » (relevée le 01/12/2026)
+  phone: '01 49 61 01 94',
+  phoneHref: '+33149610194',
   whatsapp: '', // TODO : numéro WhatsApp (format 336XXXXXXXX). Vide = boutons WhatsApp masqués
   email: '', // TODO : e-mail de l'agence. Vide = lien e-mail masqué
   address: {
-    street: '68 rue des 3 Fontanot',
-    postalCode: '92000',
-    city: 'Nanterre',
-    lat: 48.8959912,
-    lng: 2.2227311,
+    street: '80 rue du Général de Gaulle',
+    postalCode: '94290',
+    city: 'Villeneuve-le-Roi',
+    lat: 48.7350069,
+    lng: 2.4188531,
   },
   hours: [
-    { days: 'Lundi – jeudi', time: '10h00 – 14h00 · 15h00 – 19h00' },
-    { days: 'Vendredi', time: '10h00 – 13h00 · 15h00 – 19h00' },
-    { days: 'Samedi, dimanche', time: 'Fermé' },
+    { days: 'Mardi – vendredi', time: '15h00 – 19h00' },
+    { days: 'Samedi', time: '10h00 – 12h30' },
+    { days: 'Lundi, dimanche', time: 'Fermé' },
   ],
   /** Mêmes horaires, au format schema.org (référencement Google) */
   openingHoursSpec: [
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '10:00', closes: '14:00' },
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '15:00', closes: '19:00' },
-    { days: ['Friday'], opens: '10:00', closes: '13:00' },
+    { days: ['Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '15:00', closes: '19:00' },
+    { days: ['Saturday'], opens: '10:00', closes: '12:30' },
   ],
   drivingHours: 'Horaires d’accueil de l’agence. Leçons de conduite sur rendez-vous.',
 
-  /** Note Google (fiche Maps, relevée le 18/11/2026) */
+  /** Note Google (fiche Maps, relevée le 01/12/2026) */
   google: {
-    rating: 4.8,
-    reviews: 177,
-    fiveStars: 161,
+    rating: 4.5,
+    reviews: 167,
+    fiveStars: 142,
     /** Répartition des notes, de 5 à 1 étoile */
-    distribution: [161, 9, 1, 0, 6],
-    url: 'https://maps.google.com/?cid=17823600035465599343',
+    distribution: [142, 5, 0, 1, 19],
+    url: 'https://maps.google.com/?cid=1836760191661232023',
   },
 
   /**
@@ -58,11 +57,11 @@ export const site = {
   social: {
     instagram: '', // TODO (vide = icône masquée)
     tiktok: '', // TODO (vide = icône masquée)
-    google: 'https://maps.google.com/?cid=17823600035465599343',
+    google: 'https://maps.google.com/?cid=1836760191661232023',
   },
 
   // Agrément préfectoral — obligatoire sur le site d'une auto-école. TODO
-  agrement: 'E 00 092 0000 0',
+  agrement: 'E 00 094 0000 0',
   siret: '000 000 000 00000', // TODO
 };
 
@@ -129,12 +128,12 @@ export const formations: Formation[] = [
     clip: '06-code',
   },
   {
-    id: 'accelere',
-    title: 'Stage accéléré',
-    kicker: 'Permis en quelques semaines',
-    text: 'Une formation intensive pour ceux qui ont besoin du permis rapidement : planning dédié et date d’examen anticipée.',
-    points: ['Planning intensif', 'Moniteur référent'],
-    icon: 'bolt',
+    id: 'supervisee',
+    title: 'Conduite supervisée',
+    kicker: 'Dès 18 ans',
+    text: 'Après la formation initiale, conduisez avec un accompagnateur pour prendre de l’expérience avant de passer l’examen.',
+    points: ['Dès 18 ans', 'Sans durée minimale'],
+    icon: 'family',
   },
   {
     id: 'passerelle',
@@ -168,23 +167,23 @@ export const steps = [
 export const reasons = [
   {
     title: 'Des moniteurs pédagogues',
-    text: 'La pédagogie est le mot qui revient le plus dans nos avis Google : on prend le temps d’expliquer, jusqu’à ce que ce soit acquis.',
+    text: 'Moniteurs et pédagogie sont les sujets qui reviennent le plus dans nos avis Google : on prend le temps d’expliquer, dans une ambiance familiale.',
     icon: 'shield',
   },
   {
     title: 'Un secrétariat qui vous suit',
-    text: 'Dossier, planning, dates d’examen : une interlocutrice disponible à l’agence, saluée par nos élèves.',
+    text: 'Dossier, planning de conduite, dates d’examen : une équipe disponible à l’agence, saluée par nos élèves.',
     icon: 'calendar',
   },
   {
-    title: 'Au pied du RER A',
-    text: 'L’agence est à deux pas de la gare Nanterre-Préfecture et de la Préfecture des Hauts-de-Seine. Facile après les cours ou le travail.',
-    icon: 'train',
+    title: 'Un enseignant tuteur',
+    text: 'Un moniteur vous est attribué pendant votre formation : un vrai suivi, et des leçons adaptées à votre niveau.',
+    icon: 'route',
   },
   {
-    title: 'Le code, où vous voulez',
-    text: 'Entraînement au code en ligne avec les outils Codes Rousseau, en complément des séances à l’agence.', // TODO : à confirmer
-    icon: 'book',
+    title: 'L’éco-conduite, dès le départ',
+    text: 'Anticiper, rouler souple, consommer moins : de bons réflexes pour l’examen comme pour la suite.',
+    icon: 'sparkle',
   },
 ] as const;
 
@@ -279,20 +278,20 @@ export const funding = [
 ];
 
 /**
- * Avis Google — thèmes les plus cités dans les avis de la fiche Maps (relevés le 18/11/2026).
+ * Avis Google — thèmes les plus cités dans les avis de la fiche Maps (relevés le 01/12/2026).
  * `count` = nombre d'avis mentionnant le thème.
  */
 export const reviewThemes = [
-  { label: 'Pédagogie', count: 35 },
-  { label: 'Moniteurs', count: 25 },
-  { label: 'Secrétariat', count: 18 },
-  { label: 'Confiance', count: 10 },
-  { label: 'Élèves', count: 9 },
-  { label: 'Équipe', count: 8 },
-  { label: 'Bienveillance', count: 8 },
-  { label: 'Bonne humeur', count: 7 },
-  { label: 'Compétences', count: 5 },
-  { label: 'Code', count: 5 },
+  { label: 'Moniteurs', count: 30 },
+  { label: 'Pédagogie', count: 22 },
+  { label: 'Permis', count: 19 },
+  { label: 'Éco-conduite', count: 10 },
+  { label: 'Secrétariat', count: 10 },
+  { label: 'Ambiance familiale', count: 9 },
+  { label: 'Formation', count: 7 },
+  { label: 'Code', count: 7 },
+  { label: 'Professionnalisme', count: 7 },
+  { label: 'Compétence', count: 5 },
 ];
 
 /**
@@ -303,9 +302,9 @@ export const reviewThemes = [
  */
 export const reviews: { name: string; tag: string; text: string }[] = [
   {
-    name: 'Yohann C.',
-    tag: 'Avis Google · octobre 2026',
-    text: 'Super auto-école ! Des cours clairs, bien expliqués et des moniteurs vraiment professionnels.',
+    name: 'Owen C.',
+    tag: 'Avis Google · 2026',
+    text: 'Une très bonne expérience passée avec cette auto-école.',
   },
 ];
 
@@ -332,7 +331,7 @@ export const faq = [
   },
   {
     q: 'Où se déroulent les leçons de conduite ?',
-    a: 'Les leçons démarrent de l’agence, rue des 3 Fontanot à Nanterre, et se déroulent sur les parcours d’examen du secteur, en ville et sur voie rapide, pour vous préparer aux conditions réelles.',
+    a: 'Les leçons démarrent de l’agence, rue du Général de Gaulle à Villeneuve-le-Roi, et se déroulent sur les parcours d’examen du secteur, en ville et sur voie rapide, pour vous préparer aux conditions réelles.',
   },
 ];
 

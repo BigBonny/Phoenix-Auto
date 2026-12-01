@@ -116,7 +116,7 @@ const directions = `https://www.google.com/maps/dir/?api=1&destination=${lat},${
           <div class="field field--check">
             <label class="check">
               <input id="f-rgpd" type="checkbox" name="rgpd" required aria-describedby="f-rgpd-err" />
-              <span>J’accepte que l’Auto-École de la Préfecture utilise ces informations pour me recontacter. <span aria-hidden="true">*</span></span>
+              <span>J’accepte que First Drive Éco Conduite utilise ces informations pour me recontacter. <span aria-hidden="true">*</span></span>
             </label>
             <p class="field__error" id="f-rgpd-err"></p>
           </div>
@@ -345,7 +345,7 @@ const directions = `https://www.google.com/maps/dir/?api=1&destination=${lat},${
     const wrap = mapBtn.closest<HTMLElement>('[data-map]')!;
     const iframe = document.createElement('iframe');
     iframe.src = wrap.dataset.map!;
-    iframe.title = 'Plan d’accès à l’Auto-École de la Préfecture, Nanterre';
+    iframe.title = 'Plan d’accès à First Drive Éco Conduite, Villeneuve-le-Roi';
     iframe.loading = 'lazy';
     wrap.replaceChildren(iframe);
   });

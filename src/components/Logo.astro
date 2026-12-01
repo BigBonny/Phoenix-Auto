@@ -7,7 +7,7 @@ interface Props {
 const { size = 40, withText = true, id = 'lg' } = Astro.props;
 ---
 <span class="logo">
-  <!-- Sceau « Préfecture » : tampon cranté + volant -->
+  <!-- Sceau : tampon cranté + volant -->
   <svg class="logo__mark" width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id={`${id}-brand`} x1="0" y1="1" x2="0.6" y2="0">
@@ -26,8 +26,8 @@ const { size = 40, withText = true, id = 'lg' } = Astro.props;
   </svg>
   {withText && (
     <span class="logo__text">
-      <span class="logo__sub">Auto-école de la</span>
-      <span class="logo__name">Préfecture</span>
+      <span class="logo__sub">First Drive</span>
+      <span class="logo__name">Éco Conduite</span>
     </span>
   )}
 </span>

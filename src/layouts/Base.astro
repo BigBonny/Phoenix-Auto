@@ -10,7 +10,7 @@ interface Props {
   description?: string;
 }
 const {
-  title = `${site.name} · Nanterre (92) — Permis B, boîte auto, conduite accompagnée`,
+  title = `${site.name} · Villeneuve-le-Roi (94) — Permis B, boîte auto, conduite accompagnée`,
   description = site.description,
 } = Astro.props;
 
@@ -39,7 +39,7 @@ const jsonLd = {
         addressCountry: 'FR',
       },
       geo: { '@type': 'GeoCoordinates', latitude: site.address.lat, longitude: site.address.lng },
-      areaServed: ['Nanterre', 'Puteaux', 'Courbevoie', 'Rueil-Malmaison', 'Colombes', 'Suresnes', 'La Garenne-Colombes'],
+      areaServed: ['Villeneuve-le-Roi', 'Orly', 'Ablon-sur-Seine', 'Choisy-le-Roi', 'Villeneuve-Saint-Georges', 'Athis-Mons', 'Thiais'],
       openingHoursSpecification: site.openingHoursSpec.map((h) => ({
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: h.days,

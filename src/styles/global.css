@@ -1,7 +1,7 @@
-/* ───────────────────────── Auto-École de la Préfecture — Design tokens ───────────────────────── */
+/* ───────────────────────── First Drive Éco Conduite — Design tokens ───────────────────────── */
 :root {
   /* Brand */
-  /* Palette « Vert Préfecture » — reprise de la devanture (lettrage vert sur blanc) */
+  /* Palette verte — reprise de la devanture (lettrage vert anis sur vitrine) */
   --ink: #0b1d15;        /* vert nuit — sections sombres */
   --ink-2: #13291f;      /* surfaces sur vert nuit */
   --ink-3: #1c3829;
